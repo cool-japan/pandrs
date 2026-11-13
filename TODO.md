@@ -762,7 +762,7 @@ We welcome contributions in the following areas:
 ---
 
 Last Updated: 2026-08-24
-Maintainer: COOLJAPAN OU (Team Kitasan)
+Maintainer: COOLJAPAN OU (Team KitaSan)
 
 ## Stubs to implement (added 2026-06-12 by /cooljapan-stub-check)
 

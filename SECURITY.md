@@ -13,7 +13,7 @@ public issue.
 
 There is no dedicated security email address, published SLA, or paid support
 tier for this project. PandRS is maintained by a small team (COOLJAPAN OU /
-Team Kitasan) on a best-effort basis.
+Team KitaSan) on a best-effort basis.
 
 ## Supported Versions
 
