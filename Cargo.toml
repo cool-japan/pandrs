@@ -87,7 +87,7 @@ arrow = { version = "58.1.0", default-features = false, features = [
 
 # Excel support (Pure Rust - COOLJAPAN Policy)
 oxiarc-archive = "0.4.2"  # Pure Rust ZIP for xlsx
-quick-xml = { package = "oxixml-quickxml-compat", version = "0.1.2" }  # XML parsing for xlsx
+quick-xml = { package = "oxixml-quickxml-compat", version = "0.1.3" }  # XML parsing for xlsx
 
 # WebAssembly support
 wasm-bindgen = "0.2.127"  # WebAssembly bindings
