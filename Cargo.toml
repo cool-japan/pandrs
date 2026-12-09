@@ -104,9 +104,9 @@ plotters-canvas = "0.3.1"  # Canvas backend for plotters
 ndarray = "0.17.2"  # N-dimensional arrays (root/default; py_bindings also uses 0.17.2 to match numpy 0.29's ABI)
 
 # SciRS2 ecosystem integration
-scirs2-core = { version = "0.6.5", features = ["validation", "parallel", "random"] }
-scirs2-stats = "0.6.5"
-scirs2-linalg = "0.6.5"
+scirs2-core = { version = "0.6.6", features = ["validation", "parallel", "random"] }
+scirs2-stats = "0.6.6"
+scirs2-linalg = "0.6.6"
 
 # Distributed processing support - downgraded for chrono compatibility
 # Pure Rust policy: default-features = false drops the `compression` feature, which
